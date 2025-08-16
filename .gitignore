@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Azure Functions
+local.settings.json
+.python_packages/
+.func/
+.vscode/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Test images (optional - remove if you want to include test images)
+# test-images/
+
+# Environment variables
+.env
+
+# Azure
+*.azureconfig
+appsettings.json
+appsettings.*.json
+
+# Database
+*.db
+*.sqlite
+
+# Temporary files
+tmp/
+temp/

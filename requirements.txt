@@ -1,0 +1,15 @@
+# Azure Functions and Durable Functions
+azure-functions==1.18.0
+azure-functions-durable==1.2.9
+
+# Azure Storage
+azure-storage-blob==12.19.0
+
+# Image processing
+Pillow==10.2.0
+
+# Database
+pyodbc==5.0.1
+
+# Azure Core
+azure-core==1.29.6
